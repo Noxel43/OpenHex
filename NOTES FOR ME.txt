@@ -1,0 +1,3 @@
+NOTES FOR ME:
+
+if center is used, maybe make the cylinder transparent and then attachable
